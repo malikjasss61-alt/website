@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website Menu</title>
+<style>
+body {
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.menu-container {
+  position: relative;
+  text-align: center;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.links {
+  display: none;
+  margin-top: 15px;
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.links a {
+  display: block;
+  color: #333;
+  text-decoration: none;
+  padding: 8px;
+  transition: 0.3s;
+}
+
+.links a:hover {
+  background-color: #007bff;
+  color: white;
+  border-radius: 5px;
+}
+</style>
+</head>
+<body>
+
+<div class="menu-container">
+  <button onclick="toggleMenu()"> Website</button>
+  <div class="links" id="socialLinks">
+    <a href="https://www.tiktok.com" target="_blank">TikTok</a>
+    <a href="https://www.youtube.com" target="_blank">YouTube</a>
+    <a href="https://www.facebook.com" target="_blank">Facebook</a>
+    <a href="https://www.instagram.com" target="_blank">Instagram</a>
+    <a href="https://www.google.com" target="_blank">Google</a>
+  </div>
+</div>
+
+<script>
+function toggleMenu() {
+  const menu = document.getElementById("socialLinks");
+  menu.style.display = (menu.style.display === "block") ? "none" : "block";
+}
+</script>
+
+</body>
+</html>
